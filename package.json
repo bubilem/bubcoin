@@ -1,0 +1,20 @@
+{
+  "name": "bubcoin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "blockchain",
+    "education",
+    "express",
+    "cryptocurrency"
+  ],
+  "author": "Bubilem",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
